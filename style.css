@@ -1,0 +1,84 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffe6f0; /* tatlÄ± pembe arka plan */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ffb6c1; /* pembe ton */
+    color: white;
+    padding: 20px;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+    position: relative;
+}
+
+header .author {
+    font-size: 0.6em;
+    color: #fff;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+main {
+    display: flex;
+    flex-wrap: wrap; /* alt satÄ±ra geÃ§ebilir */
+    justify-content: center; /* ortala */
+    gap: 20px; /* kartlar arasÄ± boÅŸluk */
+    padding: 20px;
+}
+
+
+.card {
+    background-color: #fff0f5; /* hafif pembe kart */
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 250px; /* tÃ¼m kartlar aynÄ± geniÅŸlikte */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* iÃ§erik ortalanÄ±r */
+}
+
+
+.card h2 {
+    margin: 10px 0;
+}
+
+/* Kart resimleri */
+.card img {
+    width: 80%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Kart aÃ§Ä±klama metni */
+.card p {
+    font-size: 0.9em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Buton stili */
+.card button {
+    background-color: #ff69b4; /* canlÄ± pembe */
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background-color: #ff1493;
+}
